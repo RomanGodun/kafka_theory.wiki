@@ -16,3 +16,8 @@
 * Адресная книга (data)
 
 ![image](https://github.com/RomanGodun/kafka_theory/assets/40138357/c4610c0a-1e26-41e0-a060-968b1a1b134f)
+
+Kafka это master-slave система поэтому один из брокеров назначается **Контроллером** (назначает Zookeeper). Контроллер отвечает за **консистентность данных** 
+
+![image](https://github.com/RomanGodun/kafka_theory/assets/40138357/cb9d4615-2047-494b-838c-e83ddc5b05e6)
+
