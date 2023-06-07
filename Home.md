@@ -66,3 +66,8 @@
 * [Topic/Partition](https://github.com/RomanGodun/kafka_theory/wiki/Topic-and-Partition) - поток сообщений разделенный на несколько подпотоков
 * [Producer](https://github.com/RomanGodun/kafka_theory/wiki/Producer)- тот кто посылает сообщения
 * [Consumer](https://github.com/RomanGodun/kafka_theory/wiki/Consumer) - тот кто принимает сообщения
+
+</br>
+
+* [Replication](https://github.com/RomanGodun/kafka_theory/wiki/Replication) - система репликации данных в Kafka
+* [Storage for Kafka](https://github.com/RomanGodun/kafka_theory/wiki/Storage-for-Kafka) - организация хранения в Kafka
