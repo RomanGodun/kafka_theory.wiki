@@ -1,4 +1,5 @@
-Платформа распределенной потоковой передачи событий (распределенный брокер сообщений) с открытым исходным кодом, 
+Платформа распределенной потоковой передачи событий (распределенный брокер сообщений) с открытым исходным кодом
+ 
 **Интересные факты:**
 
 * Разработана в LinkedIn
@@ -59,9 +60,9 @@
 ## Основные сущности Kafka:
 
 
-* Broker - нода управляющая передачей сообщений
-* Zookeeper - база метаданных в которой хранится состояние кластера
-* Message (Record) - сообщение передаваемое от консьюмера к продюсеру
-* Topic/Partition - поток сообщений разделенный на несколько подпотоков
-* Producer - тот кто посылает сообщения
-* Consumer - тот кто принимает сообщения
+* [Broker](https://github.com/RomanGodun/kafka_theory/wiki/Broker-(Kafka-Server-%7C-Kafka-Node)-and-Zookeepr) - нода управляющая передачей сообщений
+* [Zookeeper](https://github.com/RomanGodun/kafka_theory/wiki/Broker-(Kafka-Server-%7C-Kafka-Node)-and-Zookeepr) - база метаданных в которой хранится состояние кластера
+* [Message (Record)](https://github.com/RomanGodun/kafka_theory/wiki/Message-(Record-%7C-Event))  - сообщение передаваемое от консьюмера к продюсеру
+* [Topic/Partition](https://github.com/RomanGodun/kafka_theory/wiki/Topic-and-Partition) - поток сообщений разделенный на несколько подпотоков
+* [Producer](https://github.com/RomanGodun/kafka_theory/wiki/Producer)- тот кто посылает сообщения
+* [Consumer](https://github.com/RomanGodun/kafka_theory/wiki/Consumer) - тот кто принимает сообщения
